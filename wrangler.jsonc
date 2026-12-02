@@ -5,9 +5,11 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-11-01",
   "observability": { "enabled": true },
+  // كل دقيقة: يرسل تذكيرات المواعيد التي حان وقتها ولو كان التطبيق مغلقاً
+  "triggers": { "crons": ["* * * * *"] },
   "vars": {
     "FIREBASE_PROJECT": "eng-hub-5c30a",
     "APP_ORIGIN": "https://abdalrahmansadoon.github.io"
   },
-  "d1_databases": [{ "binding": "DB", "database_name": "enghub-push","database_id": "9dd34c15-17dd-43e9-9841-b0c3393b4fee" }]
+  "d1_databases": [{ "binding": "DB", "database_name": "enghub-push", "database_id": "9dd34c15-17dd-43e9-9841-b0c3393b4fee" }]
 }
